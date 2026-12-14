@@ -9,8 +9,8 @@ use GuzzleHttp\Exception\GuzzleException;
 use GuzzleHttp\HandlerStack;
 use GuzzleHttp\Psr7;
 use GuzzleHttp\Psr7\Request;
-use GuzzleHttp\Psr7\Response;
 use Eduframe\Exceptions\ApiException;
+use Psr\Http\Message\ResponseInterface;
 
 const PRODUCTION = 'production';
 const TESTING = 'testing';
@@ -225,7 +225,7 @@ class Connection
     /**
      * @throws ApiException
      */
-    private function parseResponse(Response $response): array|null {
+    private function parseResponse(ResponseInterface $response): array|null {
         try {
             Psr7\Message::rewindBody($response);
             return json_decode($response->getBody()->getContents(), true);

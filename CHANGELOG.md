@@ -1,5 +1,12 @@
 # Changelog
 
+## [2.4.0](https://github.com/Eduframe/eduframe-php-client/compare/v2.3.1...v2.4.0) (2026-12-15)
+
+
+### Features
+
+* Allow Guzzle 8 ([8ef1485](https://github.com/Eduframe/eduframe-php-client/commit/8ef1485218cfd3217be0909216986dfda93e3a88))
+
 ## [2.3.1](https://github.com/Eduframe/eduframe-php-client/compare/v2.3.0...v2.3.1) (2026-11-24)
 
 
